@@ -25,7 +25,10 @@ document.querySelector(".logo").src = "images/"+Config.siteLogo
 
 root.style.setProperty("--background", Config.backgroundColor);
 root.style.setProperty("--navBackground", Config.navBackgroundColor);
+root.style.setProperty("--midBackground", Config.midBackgroundColor);
+root.style.setProperty("--middleText", Config.textColor);
 root.style.setProperty("--bottomBackground", Config.bottomBackgroundColor);
+root.style.setProperty("--bottomText", Config.textColor);
 
 function setupList(container, items) {
   container.innerHTML = items.map(item => `
