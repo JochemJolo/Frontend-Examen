@@ -3,6 +3,7 @@
 Mijn examen van Frontend. De site staat live op:
 https://jochemjolo.github.io/
 Ik heb dit gedaan, omdat die anders problemen heeft met het vinden van robots.txt binnen in Frontend-examen zelf.
+Op de repository jochemjolo.github.io staan precies de zelfde files
 
 ## Lokaal draaien
 
@@ -40,5 +41,16 @@ Wat is aangepast:
 Resultaten:
 
 - Lighthouse lokaal na de fixes: **Accessibility 100, Best Practices 100, SEO 100**
-- PageSpeed Insights mobiel/desktop: **TODO invullen na deploy**.
-- Google Search Console sitemap/indexering: **TODO invullen na deploy**.
+  (performance is hier niet gemeten).
+- PageSpeed Insights mobiel: **Performance 100, Accessibility 100,
+  Best Practices 96, SEO 100**. Screenshot:
+  `Test Results/pagespeed/Pagespeed test Mobiel.png`.
+- PageSpeed Insights desktop: **Performance 100, Accessibility 100,
+  Best Practices 100, SEO 100**. Screenshot:
+  `Test Results/pagespeed/Pagespeed test Desktop.png`.
+- Google Search Console sitemap/indexering: **TODO invullen** (sitemap-URL:
+  `https://jochemjolo.github.io/sitemap.xml`).
+
+De live site draait op `https://jochemjolo.github.io/` (de repo
+`JochemJolo.github.io`). Daarom verwijst de canonieke URL en de sitemap naar
+die root-URL; `robots.txt` moet op de host-root staan.

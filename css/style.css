@@ -275,5 +275,17 @@ body #itemDialog::backdrop {
     font-size: 14px;
   }
 }
+@media (max-width: 360px) {
+  body .topNavBar .navigation .navigationContainer {
+    gap: 2px;
+  }
+  body .topNavBar .navigation .navigationContainer li {
+    padding: 5px 0;
+  }
+  body .topNavBar .navigation .navigationContainer li a {
+    font-size: 11px;
+    white-space: nowrap;
+  }
+}
 
 /*# sourceMappingURL=style.css.map */
